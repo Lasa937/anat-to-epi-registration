@@ -1,0 +1,25 @@
+# Imaging data and derived files: never commit subject data
+*.nii
+*.nii.gz
+*.mgz
+*.mgh
+*.dcm
+*.IMA
+*.mat
+*.h5
+
+# Subject-specific configuration and matrices (config.sh is the template and IS committed)
+config_*.sh
+initial_matrix*.txt
+
+# Output folders
+transforms/
+derivatives/
+freesurfer/
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
